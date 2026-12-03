@@ -1,0 +1,10 @@
+Source/.venv/
+Source/build/
+Source/dist/
+Source/Release/
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
+*.msix
+*.pfx
+*.p12
