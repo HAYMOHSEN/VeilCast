@@ -1,0 +1,86 @@
+[
+  {
+    "Language": "ar",
+    "File": "1-home.png",
+    "Width": 1750,
+    "Height": 988,
+    "Bytes": 130992
+  },
+  {
+    "Language": "ar",
+    "File": "2-protection.png",
+    "Width": 1750,
+    "Height": 988,
+    "Bytes": 105231
+  },
+  {
+    "Language": "ar",
+    "File": "3-text.png",
+    "Width": 1750,
+    "Height": 988,
+    "Bytes": 157270
+  },
+  {
+    "Language": "ar",
+    "File": "4-automation.png",
+    "Width": 1750,
+    "Height": 988,
+    "Bytes": 112571
+  },
+  {
+    "Language": "ar",
+    "File": "5-appearance.png",
+    "Width": 1750,
+    "Height": 988,
+    "Bytes": 111349
+  },
+  {
+    "Language": "ar",
+    "File": "6-settings.png",
+    "Width": 1750,
+    "Height": 988,
+    "Bytes": 157635
+  },
+  {
+    "Language": "en",
+    "File": "1-home.png",
+    "Width": 1750,
+    "Height": 988,
+    "Bytes": 141822
+  },
+  {
+    "Language": "en",
+    "File": "2-protection.png",
+    "Width": 1750,
+    "Height": 988,
+    "Bytes": 115123
+  },
+  {
+    "Language": "en",
+    "File": "3-text.png",
+    "Width": 1750,
+    "Height": 988,
+    "Bytes": 156958
+  },
+  {
+    "Language": "en",
+    "File": "4-automation.png",
+    "Width": 1750,
+    "Height": 988,
+    "Bytes": 119708
+  },
+  {
+    "Language": "en",
+    "File": "5-appearance.png",
+    "Width": 1750,
+    "Height": 988,
+    "Bytes": 122418
+  },
+  {
+    "Language": "en",
+    "File": "6-settings.png",
+    "Width": 1750,
+    "Height": 988,
+    "Bytes": 162145
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "platform": "windows",
+  "packaged": true,
+  "monitors": [
+    {
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "scale": 1.25,
+      "primary": true
+    }
+  ],
+  "veil_windows": 2,
+  "curtain_windows": 1,
+  "veils_after_off": 0,
+  "text_engine": "ready",
+  "text_languages": [
+    "ar-SA"
+  ],
+  "capture_status": "excluded",
+  "hotkeys": {
+    "shield": "ok",
+    "curtain": "ok"
+  },
+  "startup_state": "disabled"
+}
