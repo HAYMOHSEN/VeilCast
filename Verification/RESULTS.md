@@ -26,3 +26,16 @@ The packaged self-test exercised the Windows desktop and the built-in private wi
 
 
 
+## Windows App Certification Kit
+
+The elevated local kit 10.0.28000.2957 tested the final MSIX by package path. The full Centennial run reported overall PASS. All required tests passed, including DPI awareness. Twenty-three checks passed and one optional check failed. WACK-final.json preserves each result and message with the package and original report hashes. Machine and installed-software inventory were excluded from the handover.
+
+The optional Blocked executables check identified process-launch API imports and command-like strings in PyInstaller, CPython, Qt and runtime libraries. A source review found no subprocess, os.system or QProcess calls in the shipped VeilCast modules. The application opens a browser or folder through Qt when the user selects an explicit link. Static references alone do not establish runtime command execution. Keep this finding with reviewer notes. The earlier candidate had a DPI warning, resolved by the embedded PerMonitorV2 declaration verified in executable-manifest.xml.
+
+To repeat from an elevated interactive Windows session:
+
+    appcert.exe test -appxpackagepath "C:\path\to\VeilCast_1.0.0.0_x64.msix" -reportoutputpath "C:\path\to\WACK.xml"
+
+Use the Windows Kits/10/App Certification Kit installation directory if the tool is outside PATH. The local result is independent of Partner Center certification.
+
+[Windows App Certification Kit instructions](https://learn.microsoft.com/en-us/windows/uwp/debug-test-perf/windows-app-certification-kit)

@@ -1,0 +1,179 @@
+{
+  "product": "Jotech.VeilCast",
+  "version": "1.0.0.0",
+  "kit": "10.0.28000.2957",
+  "partial": "FALSE",
+  "overall": "PASS",
+  "msix_sha256": "370efacf1f0abff9678a51f241f7783b692adbd191ac3d93cc566c4d3d85e1ff",
+  "original_report_sha256": "810a1c9877171399d99b08635d271d0808030cbd9947abf3b91c27f729e1fa17",
+  "checks": [
+    {
+      "name": "Install signed driver and executable files",
+      "result": "PASS",
+      "optional": "TRUE",
+      "messages": []
+    },
+    {
+      "name": "User account control run level",
+      "result": "PASS",
+      "optional": "TRUE",
+      "messages": []
+    },
+    {
+      "name": "Application count",
+      "result": "PASS",
+      "optional": "TRUE",
+      "messages": []
+    },
+    {
+      "name": "App manifest",
+      "result": "PASS",
+      "optional": "FALSE",
+      "messages": []
+    },
+    {
+      "name": "File association verbs",
+      "result": "PASS",
+      "optional": "TRUE",
+      "messages": []
+    },
+    {
+      "name": "Registry checks",
+      "result": "PASS",
+      "optional": "TRUE",
+      "messages": []
+    },
+    {
+      "name": "Enterprise Features",
+      "result": "PASS",
+      "optional": "FALSE",
+      "messages": []
+    },
+    {
+      "name": "Resource Packages",
+      "result": "PASS",
+      "optional": "FALSE",
+      "messages": []
+    },
+    {
+      "name": "Banned file analyzer",
+      "result": "PASS",
+      "optional": "FALSE",
+      "messages": []
+    },
+    {
+      "name": "Private code signing",
+      "result": "PASS",
+      "optional": "FALSE",
+      "messages": []
+    },
+    {
+      "name": "App resources",
+      "result": "PASS",
+      "optional": "TRUE",
+      "messages": []
+    },
+    {
+      "name": "Branding",
+      "result": "PASS",
+      "optional": "FALSE",
+      "messages": []
+    },
+    {
+      "name": "Debug configuration",
+      "result": "PASS",
+      "optional": "TRUE",
+      "messages": []
+    },
+    {
+      "name": "Special use capabilities",
+      "result": "PASS",
+      "optional": "FALSE",
+      "messages": []
+    },
+    {
+      "name": "ExclusiveTo attribute",
+      "result": "PASS",
+      "optional": "FALSE",
+      "messages": []
+    },
+    {
+      "name": "Type location",
+      "result": "PASS",
+      "optional": "FALSE",
+      "messages": []
+    },
+    {
+      "name": "Type name case-sensitivity",
+      "result": "PASS",
+      "optional": "FALSE",
+      "messages": []
+    },
+    {
+      "name": "Type name correctness",
+      "result": "PASS",
+      "optional": "FALSE",
+      "messages": []
+    },
+    {
+      "name": "General metadata correctness",
+      "result": "PASS",
+      "optional": "TRUE",
+      "messages": []
+    },
+    {
+      "name": "Properties",
+      "result": "PASS",
+      "optional": "FALSE",
+      "messages": []
+    },
+    {
+      "name": "Archive files usage",
+      "result": "PASS",
+      "optional": "TRUE",
+      "messages": []
+    },
+    {
+      "name": "Blocked executables",
+      "result": "FAIL",
+      "optional": "TRUE",
+      "messages": [
+        "File VeilCast\\VeilCast.exe contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+        "File VeilCast\\_internal\\PySide6\\Qt6Core.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+        "File VeilCast\\_internal\\PySide6\\Qt6Core.dll contains a reference to a \"Launch Process\" related API shell32.dll!ShellExecuteExW",
+        "File VeilCast\\_internal\\python312.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+        "File VeilCast\\_internal\\python312.dll contains a reference to a \"Launch Process\" related API shell32.dll!ShellExecuteW",
+        "File VeilCast\\_internal\\PySide6\\plugins\\platforms\\qwindows.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+        "File VeilCast\\_internal\\PySide6\\plugins\\platforms\\qwindows.dll contains a reference to a \"Launch Process\" related API shell32.dll!ShellExecuteW",
+        "File VeilCast\\_internal\\PySide6\\plugins\\platforms\\qdirect2d.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+        "File VeilCast\\_internal\\PySide6\\plugins\\platforms\\qdirect2d.dll contains a reference to a \"Launch Process\" related API shell32.dll!ShellExecuteW",
+        "File VeilCast.exe contains a blocked executable reference to \"cMd\".",
+        "File libcrypto-3.dll contains a blocked executable reference to \"cmd\".",
+        "File libssl-3.dll contains a blocked executable reference to \"cmd\".",
+        "File python312.dll contains a blocked executable reference to \"cSI\".",
+        "File python312.dll contains a blocked executable reference to \"cmd\".",
+        "File ucrtbase.dll contains a blocked executable reference to \"cmd.exe\".",
+        "File unicodedata.pyd contains a blocked executable reference to \"CSI\".",
+        "File unicodedata.pyd contains a blocked executable reference to \"BASH\".",
+        "File _socket.pyd contains a blocked executable reference to \"cmd\".",
+        "File Qt6Core.dll contains a blocked executable reference to \"dnX\".",
+        "File Qt6Gui.dll contains a blocked executable reference to \"CdB\".",
+        "File Qt6Gui.dll contains a blocked executable reference to \"reg\".",
+        "File Qt6Gui.dll contains a blocked executable reference to \"CMD\".",
+        "File Qt6Gui.dll contains a blocked executable reference to \"CSI\"."
+      ]
+    },
+    {
+      "name": "Platform appropriate files",
+      "result": "PASS",
+      "optional": "TRUE",
+      "messages": []
+    },
+    {
+      "name": "DPIAwarenessValidation",
+      "result": "PASS",
+      "optional": "FALSE",
+      "messages": []
+    }
+  ]
+}

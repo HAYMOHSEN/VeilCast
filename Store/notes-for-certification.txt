@@ -4,3 +4,5 @@
 4. For text recognition, disable whole-window protection on the sample window, enable Sensitive text and the shield. Allow a scan interval. Use the English OCR language for the English sample. Recognition varies by input and language.
 5. Share the entire desktop and check the resulting video from a second device. A single-window capture can omit overlays.
 6. In Settings, export a test profile, import it and restart from the tray. Switch the interface to Arabic and check navigation. Quit from the tray.
+
+Local WACK passed overall on the final x64 MSIX. Its optional Blocked executables scan identified static API and string references in bundled Python, Qt and runtime files. VeilCast uses Qt to open the privacy document and support destination when requested. The shipped application modules contain no subprocess, os.system or QProcess calls.
