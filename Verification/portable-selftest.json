@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "platform": "windows",
+  "packaged": false,
+  "veil_windows": 2,
+  "curtain_windows": 1,
+  "veils_after_off": 0,
+  "text_engine": "ready",
+  "capture_status": "excluded",
+  "hotkeys": {
+    "shield": "ok",
+    "curtain": "ok"
+  }
+}

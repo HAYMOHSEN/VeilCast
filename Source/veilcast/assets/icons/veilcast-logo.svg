@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9182FF"/><stop offset="1" stop-color="#4A39DF"/></linearGradient>
+<linearGradient id="veil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6AF5D0"/><stop offset="1" stop-color="#16B88C"/></linearGradient>
+<clipPath id="win"><rect x="40" y="58" width="176" height="140" rx="20"/></clipPath>
+</defs>
+<rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+<rect x="40" y="58" width="176" height="140" rx="20" fill="#FFFFFF"/>
+<circle cx="64" cy="80" r="6" fill="#CFC8FF"/><circle cx="84" cy="80" r="6" fill="#CFC8FF"/>
+<rect x="60" y="108" width="52" height="10" rx="5" fill="#E4E0FF"/>
+<rect x="60" y="130" width="40" height="10" rx="5" fill="#E4E0FF"/>
+<rect x="60" y="152" width="48" height="10" rx="5" fill="#E4E0FF"/>
+<g clip-path="url(#win)">
+<path d="M126 40 C 106 92, 158 120, 122 210 L 230 210 L 230 40 Z" fill="url(#veil)"/>
+<path d="M150 40 C 136 86, 174 112, 150 210" fill="none" stroke="#0F9C76" stroke-opacity="0.35" stroke-width="6"/>
+<path d="M126 40 C 106 92, 158 120, 122 210" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="4"/>
+</g>
+</svg>

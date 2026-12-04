@@ -1,0 +1,6 @@
+# Tests and development tools (in addition to requirements.txt)
+pytest>=8
+# Linux-only: development backend, end-to-end tests and screenshot tools
+python-xlib>=0.33 ; sys_platform == "linux"
+pytesseract>=0.3.10 ; sys_platform == "linux"
+pillow>=10 ; sys_platform == "linux"

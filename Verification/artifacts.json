@@ -1,0 +1,11 @@
+{
+  "identity": {
+    "Name": "Jotech.VeilCast",
+    "Publisher": "CN=73B709AB-BF94-4318-AE43-BAAA136F59D9",
+    "Version": "1.0.0.0",
+    "ProcessorArchitecture": "x64"
+  },
+  "identical_payload_files": 133,
+  "msix_sha256": "370efacf1f0abff9678a51f241f7783b692adbd191ac3d93cc566c4d3d85e1ff",
+  "portable_sha256": "02b44af402def1a388933039dfeb6c7fbfda4083804d891242b001335e01322f"
+}
